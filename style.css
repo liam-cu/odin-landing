@@ -1,0 +1,165 @@
+body {
+    font-family: Roboto, sans-serif;
+    margin: auto;
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+}
+
+button {
+    background-color: #3882f6;
+    color: #e5e7eb;
+    font-size: 18px;
+    border-radius: 10px;
+    width: 150px;
+    height: 40px;
+    border: none;
+    padding: 0;
+    margin: 0;
+    appearance: none;
+}
+
+.footer, #hero-div {
+    background-color: #1f2937;
+}
+
+.logo h1 {
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+.nav, .hero-text {
+    color: #e5e7eb;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+#hero-div {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px 300px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.links {
+    display: flex;
+    gap: 30px;
+}
+
+#hero-content-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 500px;
+}
+
+.hero-title {
+    color: #f9faf8;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.img-txt {
+    position: relative;
+}
+
+#hero-img {
+    height: 300px;
+    width: auto;
+    opacity: 0.5;
+    border-radius: 5px;
+}
+
+.hero-img-txt {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero-img-txt {
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+#icon-div {
+    flex-direction: column;
+}
+
+.info-heading {
+    color: #1f2937;
+    font-size: 36px;
+    font-weight: 900;
+    text-align: center;
+}
+
+.icons {
+    display: flex;
+    gap: 20px;
+}
+
+.icon {
+    flex-basis: 200px;
+    text-align: center;
+}
+
+.icon-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 2px solid #3882f6;
+}
+
+#quote-div {
+    background-color: #e5e7eb;
+    flex-direction: column;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.quote {
+    color: #1f2937;
+    font-size: 36px;
+    font-weight: 300;
+}
+
+.source {
+    align-self: flex-end;
+    margin-top: 20px;
+}
+
+.call {
+    background-color: #3882f6;
+    padding: 10px 100px 10px 100px;
+    border-radius: 5px;
+    color: #e5e7eb;
+    display: flex;
+    align-items: center;
+}
+
+.call button {
+    border: 2px solid #f9faf8;
+}
+
+.footer {
+    color: #e5e7eb;
+    text-align: center;
+}
